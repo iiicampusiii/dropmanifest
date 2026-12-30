@@ -1,0 +1,10 @@
+repo: iiicampusiii/dropmanifest
+checked_at: 2026-12-30T07:26:34Z
+login: iiicampusiii
+http_code: HTTP 200
+description: Assemble content under a hard byte budget with a full manifest of what was included and what was elided, and exit non-zero when anything was dropped. Stdlib-only, no network.
+topics_count: 8
+topics: byte-budget, cli, manifest, python, silent-failure, stdlib, tooling, truncation
+readme_bytes: 3605
+cover_bytes: 34056
+default_branch: main
