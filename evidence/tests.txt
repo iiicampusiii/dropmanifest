@@ -1,0 +1,35 @@
+test_duplicate_ids_exit_2 (test_cli.CliTests.test_duplicate_ids_exit_2) ... ok
+test_exit_0_complete (test_cli.CliTests.test_exit_0_complete) ... ok
+test_exit_3_with_allow_elide (test_cli.CliTests.test_exit_3_with_allow_elide) ... ok
+test_exit_4_when_elided_and_strict (test_cli.CliTests.test_exit_4_when_elided_and_strict) ... ok
+test_invalid_json_exit_2 (test_cli.CliTests.test_invalid_json_exit_2) ... ok
+test_marker_in_cli_output (test_cli.CliTests.test_marker_in_cli_output) ... ok
+test_missing_budget_exit_2 (test_cli.CliTests.test_missing_budget_exit_2) ... ok
+test_non_array_exit_2 (test_cli.CliTests.test_non_array_exit_2) ... ok
+test_reads_items_file (test_cli.CliTests.test_reads_items_file) ... ok
+test_accounting_invariant (test_core.AdmissionTests.test_accounting_invariant) ... ok
+test_allow_elide_returns_3 (test_core.AdmissionTests.test_allow_elide_returns_3) ... ok
+test_bytes_not_chars (test_core.AdmissionTests.test_bytes_not_chars) ... ok
+test_complete_when_everything_fits (test_core.AdmissionTests.test_complete_when_everything_fits) ... ok
+test_determinism (test_core.AdmissionTests.test_determinism) ... ok
+test_duplicate_ids_rejected (test_core.AdmissionTests.test_duplicate_ids_rejected) ... ok
+test_elided_text_never_appears_in_payload (test_core.AdmissionTests.test_elided_text_never_appears_in_payload) ... ok
+test_elision_is_recorded_with_reason_and_bytes (test_core.AdmissionTests.test_elision_is_recorded_with_reason_and_bytes) ... ok
+test_empty_item_is_elided (test_core.AdmissionTests.test_empty_item_is_elided) ... ok
+test_exact_budget_is_complete (test_core.AdmissionTests.test_exact_budget_is_complete) ... ok
+test_input_not_mutated (test_core.AdmissionTests.test_input_not_mutated) ... ok
+test_invalid_budget (test_core.AdmissionTests.test_invalid_budget) ... ok
+test_invalid_max_item (test_core.AdmissionTests.test_invalid_max_item) ... ok
+test_max_item_bytes (test_core.AdmissionTests.test_max_item_bytes) ... ok
+test_priority_orders_admission (test_core.AdmissionTests.test_priority_orders_admission) ... ok
+test_single_item_larger_than_budget_is_elided (test_core.AdmissionTests.test_single_item_larger_than_budget_is_elided) ... ok
+test_marker_counts_toward_budget (test_core.MarkerTests.test_marker_counts_toward_budget) ... ok
+test_marker_lists_elided_ids_and_bytes (test_core.MarkerTests.test_marker_lists_elided_ids_and_bytes) ... ok
+test_marker_omitted_when_no_budget (test_core.MarkerTests.test_marker_omitted_when_no_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.634s
+
+OK
+
+exit=0
